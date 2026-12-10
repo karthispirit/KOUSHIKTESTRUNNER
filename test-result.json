@@ -1,7 +1,7 @@
 {
   "config": {
-    "configFile": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\my.config.ts",
-    "rootDir": "C:/Users/prema/Desktop/PlayWright/KoushikTestRunner",
+    "configFile": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\my.config.ts",
+    "rootDir": "C:/Users/prema/Desktop/Learning/PlayWright/KoushikTestRunner",
     "forbidOnly": false,
     "fullyParallel": false,
     "globalSetup": null,
@@ -16,7 +16,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/prema/Desktop/PlayWright/KoushikTestRunner/test-results",
+        "outputDir": "C:/Users/prema/Desktop/Learning/PlayWright/KoushikTestRunner/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -24,7 +24,7 @@
         },
         "id": "",
         "name": "",
-        "testDir": "C:/Users/prema/Desktop/PlayWright/KoushikTestRunner",
+        "testDir": "C:/Users/prema/Desktop/Learning/PlayWright/KoushikTestRunner",
         "testIgnore": [],
         "testMatch": [
           "visual.test.ts"
@@ -80,12 +80,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 4933,
+                  "duration": 5723,
                   "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  35199 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: letcode.png\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  35199 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: letcode.png\n\n    at C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:6:53",
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  Expected an image 1265px by 2067px, received 1265px by 3223px. 309751 pixels (ratio 0.08 of all image pixels) are different.\n\n  Snapshot: letcode.png\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  Expected an image 1265px by 2067px, received 1265px by 3223px. 309751 pixels (ratio 0.08 of all image pixels) are different.\n\n  Snapshot: letcode.png\n\n    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:6:53",
                     "location": {
-                      "file": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
+                      "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
                       "column": 53,
                       "line": 6
                     },
@@ -94,47 +94,47 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
+                        "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
                         "column": 53,
                         "line": 6
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  35199 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: letcode.png\n\n\n\u001b[0m \u001b[90m 4 |\u001b[39m test(\u001b[32m'Visual Testing'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 5 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://letcode.in/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'letcode.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m\n \u001b[90m 9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:6:53\u001b[22m"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  Expected an image 1265px by 2067px, received 1265px by 3223px. 309751 pixels (ratio 0.08 of all image pixels) are different.\n\n  Snapshot: letcode.png\n\n\n\u001b[0m \u001b[90m 4 |\u001b[39m test(\u001b[32m'Visual Testing'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 5 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://letcode.in/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'letcode.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m\n \u001b[90m 9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:6:53\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-26T13:13:31.524Z",
+                  "startTime": "2026-12-01T05:40:48.630Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "letcode-expected.png",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts-snapshots\\letcode-win32.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts-snapshots\\letcode-win32.png"
                     },
                     {
                       "name": "letcode-actual.png",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\letcode-actual.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\letcode-actual.png"
                     },
                     {
                       "name": "letcode-diff.png",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\letcode-diff.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\letcode-diff.png"
                     },
                     {
                       "name": "screenshot",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\test-failed-1.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\test-failed-1.png"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\error-context.md"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\error-context.md"
                     }
                   ],
                   "errorLocation": {
-                    "file": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
+                    "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
                     "column": 53,
                     "line": 6
                   }
@@ -164,12 +164,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "failed",
-                  "duration": 2254,
+                  "duration": 2562,
                   "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  14 pixels (ratio 0.01 of all image pixels) are different.\n\n  Snapshot: playwright.png\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  14 pixels (ratio 0.01 of all image pixels) are different.\n\n  Snapshot: playwright.png\n\n    at C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:11:53",
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  59351 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: playwright.png\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  59351 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: playwright.png\n\n    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:11:53",
                     "location": {
-                      "file": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
+                      "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
                       "column": 53,
                       "line": 11
                     },
@@ -178,47 +178,47 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
+                        "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
                         "column": 53,
                         "line": 11
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  14 pixels (ratio 0.01 of all image pixels) are different.\n\n  Snapshot: playwright.png\n\n\n\u001b[0m \u001b[90m  9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://playwright.dev/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 11 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'playwright.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 12 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:11:53\u001b[22m"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  59351 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: playwright.png\n\n\n\u001b[0m \u001b[90m  9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://playwright.dev/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 11 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'playwright.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 12 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:11:53\u001b[22m"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-26T13:13:38.088Z",
+                  "startTime": "2026-12-01T05:40:56.040Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "playwright-expected.png",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts-snapshots\\playwright-win32.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts-snapshots\\playwright-win32.png"
                     },
                     {
                       "name": "playwright-actual.png",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\playwright-actual.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\playwright-actual.png"
                     },
                     {
                       "name": "playwright-diff.png",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\playwright-diff.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\playwright-diff.png"
                     },
                     {
                       "name": "screenshot",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\test-failed-1.png"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\test-failed-1.png"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\error-context.md"
+                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\error-context.md"
                     }
                   ],
                   "errorLocation": {
-                    "file": "C:\\Users\\prema\\Desktop\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
+                    "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
                     "column": 53,
                     "line": 11
                   }
@@ -237,8 +237,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-05-26T13:13:30.949Z",
-    "duration": 9969.947,
+    "startTime": "2026-12-01T05:40:48.024Z",
+    "duration": 11199.028999999999,
     "expected": 0,
     "skipped": 0,
     "unexpected": 2,
