@@ -18,7 +18,7 @@
       {
         "outputDir": "C:/Users/prema/Desktop/Learning/PlayWright/KoushikTestRunner/test-results",
         "repeatEach": 1,
-        "retries": 0,
+        "retries": 1,
         "metadata": {
           "actualWorkers": 1
         },
@@ -27,7 +27,7 @@
         "testDir": "C:/Users/prema/Desktop/Learning/PlayWright/KoushikTestRunner",
         "testIgnore": [],
         "testMatch": [
-          "visual.test.ts"
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
         ],
         "timeout": 30000
       }
@@ -59,189 +59,196 @@
   },
   "suites": [
     {
-      "title": "test\\visual.test.ts",
-      "file": "test/visual.test.ts",
+      "title": "tests\\lauchBrowser.test.ts",
+      "file": "tests/lauchBrowser.test.ts",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "Visual Testing",
-          "ok": false,
-          "tags": [],
-          "tests": [
+          "title": "Launch Browser Tests",
+          "file": "tests/lauchBrowser.test.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [
+              "title": "should launch the browser and open a new page",
+              "ok": false,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 5723,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  Expected an image 1265px by 2067px, received 1265px by 3223px. 309751 pixels (ratio 0.08 of all image pixels) are different.\n\n  Snapshot: letcode.png\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  Expected an image 1265px by 2067px, received 1265px by 3223px. 309751 pixels (ratio 0.08 of all image pixels) are different.\n\n  Snapshot: letcode.png\n\n    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:6:53",
-                    "location": {
-                      "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
-                      "column": 53,
-                      "line": 6
-                    },
-                    "snippet": "\u001b[0m \u001b[90m 4 |\u001b[39m test(\u001b[32m'Visual Testing'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 5 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://letcode.in/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'letcode.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m\n \u001b[90m 9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
-                        "column": 53,
-                        "line": 6
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  Expected an image 1265px by 2067px, received 1265px by 3223px. 309751 pixels (ratio 0.08 of all image pixels) are different.\n\n  Snapshot: letcode.png\n\n\n\u001b[0m \u001b[90m 4 |\u001b[39m test(\u001b[32m'Visual Testing'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 5 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://letcode.in/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'letcode.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 7 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m\n \u001b[90m 9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:6:53\u001b[22m"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-01T05:40:48.630Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": [
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
                     {
-                      "name": "letcode-expected.png",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts-snapshots\\letcode-win32.png"
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 12873,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"LetCode with Koushik | Software Test Automation Hub\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"LetCode with Koushik | Software Test Automation Hub\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"LetCode with Koushik | Software Test Automation Hub\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"LetCode with Koushik | Software Test Automation Hub\"\u001b[39m\n    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts:22:23",
+                        "location": {
+                          "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts",
+                          "column": 23,
+                          "line": 22
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 20 |\u001b[39m         \u001b[90m// Check if the page title is correct\u001b[39m\n \u001b[90m 21 |\u001b[39m         \u001b[36mconst\u001b[39m title \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mtitle()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m         expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'LetCode with Koushik | Software Test Automation Hub1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m      browser\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts",
+                            "column": 23,
+                            "line": 22
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"LetCode with Koushik | Software Test Automation Hub\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"LetCode with Koushik | Software Test Automation Hub\"\u001b[39m\n\n\u001b[0m \u001b[90m 20 |\u001b[39m         \u001b[90m// Check if the page title is correct\u001b[39m\n \u001b[90m 21 |\u001b[39m         \u001b[36mconst\u001b[39m title \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mtitle()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m         expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'LetCode with Koushik | Software Test Automation Hub1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m      browser\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts:22:23\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T21:20:52.645Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\tests-lauchBrowser-Launch--14505-browser-and-open-a-new-page\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\tests-lauchBrowser-Launch--14505-browser-and-open-a-new-page\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts",
+                        "column": 23,
+                        "line": 22
+                      }
                     },
                     {
-                      "name": "letcode-actual.png",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\letcode-actual.png"
-                    },
-                    {
-                      "name": "letcode-diff.png",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\letcode-diff.png"
-                    },
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\test-failed-1.png"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-Visual-Testing\\error-context.md"
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4958,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"LetCode with Koushik | Software Test Automation Hub\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"LetCode with Koushik | Software Test Automation Hub\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"LetCode with Koushik | Software Test Automation Hub\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"LetCode with Koushik | Software Test Automation Hub\"\u001b[39m\n    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts:22:23",
+                        "location": {
+                          "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts",
+                          "column": 23,
+                          "line": 22
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 20 |\u001b[39m         \u001b[90m// Check if the page title is correct\u001b[39m\n \u001b[90m 21 |\u001b[39m         \u001b[36mconst\u001b[39m title \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mtitle()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m         expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'LetCode with Koushik | Software Test Automation Hub1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m      browser\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts",
+                            "column": 23,
+                            "line": 22
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"LetCode with Koushik | Software Test Automation Hub\u001b[7m1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"LetCode with Koushik | Software Test Automation Hub\"\u001b[39m\n\n\u001b[0m \u001b[90m 20 |\u001b[39m         \u001b[90m// Check if the page title is correct\u001b[39m\n \u001b[90m 21 |\u001b[39m         \u001b[36mconst\u001b[39m title \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mtitle()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m         expect(title)\u001b[33m.\u001b[39mtoBe(\u001b[32m'LetCode with Koushik | Software Test Automation Hub1'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m      browser\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts:22:23\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-12-10T21:21:07.343Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\tests-lauchBrowser-Launch--14505-browser-and-open-a-new-page-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\tests-lauchBrowser-Launch--14505-browser-and-open-a-new-page-retry1\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts",
+                        "column": 23,
+                        "line": 22
+                      }
                     }
                   ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
-                    "column": 53,
-                    "line": 6
-                  }
+                  "status": "unexpected"
                 }
               ],
-              "status": "unexpected"
-            }
-          ],
-          "id": "675089d4728877bd2439-9d34a1088654e3e0c0d9",
-          "file": "test/visual.test.ts",
-          "line": 4,
-          "column": 5
-        },
-        {
-          "title": "visual testing playwright dev",
-          "ok": false,
-          "tags": [],
-          "tests": [
+              "id": "2e7cdaf3c53bfe0e5b14-38c51ef463c2beba1208",
+              "file": "tests/lauchBrowser.test.ts",
+              "line": 9,
+              "column": 9
+            },
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [
+              "title": "should check if the page contains specific text",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 2562,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  59351 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: playwright.png\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  59351 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: playwright.png\n\n    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:11:53",
-                    "location": {
-                      "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
-                      "column": 53,
-                      "line": 11
-                    },
-                    "snippet": "\u001b[0m \u001b[90m  9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://playwright.dev/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 11 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'playwright.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 12 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
-                        "column": 53,
-                        "line": 11
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mBuffer\u001b[39m\u001b[2m).\u001b[22mtoMatchSnapshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\n  59351 pixels (ratio 0.02 of all image pixels) are different.\n\n  Snapshot: playwright.png\n\n\n\u001b[0m \u001b[90m  9 |\u001b[39m test(\u001b[32m'visual testing playwright dev'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://playwright.dev/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 11 |\u001b[39m     expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoMatchSnapshot(\u001b[32m'playwright.png'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 12 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts:11:53\u001b[22m"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-01T05:40:56.040Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": [
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
                     {
-                      "name": "playwright-expected.png",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts-snapshots\\playwright-win32.png"
-                    },
-                    {
-                      "name": "playwright-actual.png",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\playwright-actual.png"
-                    },
-                    {
-                      "name": "playwright-diff.png",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\playwright-diff.png"
-                    },
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\test-failed-1.png"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test-results\\test-visual-visual-testing-playwright-dev\\error-context.md"
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12556,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Content: POM\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-10T21:21:14.413Z",
+                      "annotations": [],
+                      "attachments": []
                     }
                   ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\test\\visual.test.ts",
-                    "column": 53,
-                    "line": 11
-                  }
+                  "status": "expected"
                 }
               ],
-              "status": "unexpected"
+              "id": "2e7cdaf3c53bfe0e5b14-0ba6df73039077179c34",
+              "file": "tests/lauchBrowser.test.ts",
+              "line": 27,
+              "column": 9
             }
-          ],
-          "id": "675089d4728877bd2439-8069f256e4e19cb31756",
-          "file": "test/visual.test.ts",
-          "line": 9,
-          "column": 5
+          ]
         }
       ]
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "message": "Error: locator.click: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --user-data-dir=C:\\Users\\prema\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-VUrHgT --remote-debugging-pipe --no-startup-window\n<launched> pid=32316\n[pid=32316] <gracefully close start>\n[pid=32316] <forcefully close>\n[pid=32316] <kill>\n[pid=32316] <will force kill>\n[pid=32316] taskkill stdout: SUCCESS: The process with PID 30668 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 16572 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 19044 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 20500 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 15404 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 28340 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 27420 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 21872 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 24896 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 27936 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 24352 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 32316 (child process of PID 20692) has been terminated.\r\n\nCall log:\n\u001b[2m  - waiting for locator('iframe[src=\"google_esfr\"]').contentFrame().locator('//*[@id=\"dismiss-button-element\"]/div')\u001b[22m\n\n\n\u001b[31mFailed worker ran 1 test:\u001b[39m\ntests\\lauchBrowser.test.ts:27:9 › Launch Browser Tests › should check if the page contains specific text",
+      "stack": "Error: locator.click: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --user-data-dir=C:\\Users\\prema\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-VUrHgT --remote-debugging-pipe --no-startup-window\n<launched> pid=32316\n[pid=32316] <gracefully close start>\n[pid=32316] <forcefully close>\n[pid=32316] <kill>\n[pid=32316] <will force kill>\n[pid=32316] taskkill stdout: SUCCESS: The process with PID 30668 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 16572 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 19044 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 20500 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 15404 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 28340 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 27420 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 21872 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 24896 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 27936 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 24352 (child process of PID 32316) has been terminated.\r\nSUCCESS: The process with PID 32316 (child process of PID 20692) has been terminated.\r\n\nCall log:\n\u001b[2m  - waiting for locator('iframe[src=\"google_esfr\"]').contentFrame().locator('//*[@id=\"dismiss-button-element\"]/div')\u001b[22m\n\n\n\u001b[31mFailed worker ran 1 test:\u001b[39m\ntests\\lauchBrowser.test.ts:27:9 › Launch Browser Tests › should check if the page contains specific text\n    at C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts:44:105",
+      "location": {
+        "file": "C:\\Users\\prema\\Desktop\\Learning\\PlayWright\\KoushikTestRunner\\tests\\lauchBrowser.test.ts",
+        "column": 105,
+        "line": 44
+      },
+      "snippet": "\u001b[90m   at \u001b[39mtests\\lauchBrowser.test.ts:44\n\n\u001b[0m \u001b[90m 42 |\u001b[39m         expect(content)\u001b[33m.\u001b[39mtoContain(\u001b[32m'POM'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 44 |\u001b[39m         page\u001b[33m.\u001b[39mframeLocator(\u001b[32m'iframe[src=\"google_esfr\"]'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'//*[@id=\"dismiss-button-element\"]/div'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 45 |\u001b[39m        \n \u001b[90m 46 |\u001b[39m         browser\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+    }
+  ],
   "stats": {
-    "startTime": "2026-12-01T05:40:48.024Z",
-    "duration": 11199.028999999999,
-    "expected": 0,
+    "startTime": "2026-12-10T21:20:49.225Z",
+    "duration": 39362.130999999994,
+    "expected": 1,
     "skipped": 0,
-    "unexpected": 2,
+    "unexpected": 1,
     "flaky": 0
   }
 }

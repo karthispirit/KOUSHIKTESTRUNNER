@@ -19,7 +19,7 @@ test.describe('Launch Browser Tests', async () => {
         await page.goto('https://letcode.in/');
         // Check if the page title is correct
         const title = await page.title();
-        expect(title).toBe('LetCode with Koushik | Software Test Automation Hub');
+        expect(title).toBe('LetCode with Koushik | Software Test Automation Hub1');
 
      browser.close();
     });

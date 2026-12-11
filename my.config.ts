@@ -8,8 +8,8 @@ const config : PlaywrightTestConfig = {
         screenshot : 'only-on-failure',
         video : 'retry-with-video',
     },
-    testMatch : ["visual.test.ts"],
-    //retries : 2,
+    //testMatch : ["visual.test.ts"],
+    retries : 1,
     reporter : [['dot'], ["json", {outputFile : 'test-result.json'}]]
 
 };
